@@ -116,8 +116,9 @@ for pc in M["percorsi"]:
                 a = p.get("all", "")
             gf = f' <span class="gf">{X["gf"]}</span>' if p.get("senza_glutine") else ""
             righe += f'<div class="pp"><b>{e(tr(p, "nome"))}{numeri(a)}{gf}</b><span>{e(tr(p, "desc"))}</span></div>'
+    avv_p = f'<p class="nota-p">{e(tr(pc, "avviso"))}</p>' if pc.get("avviso") else ""
     perc_html += f'''<div class="pagina"><div class="cont"><section class="percorso"><p class="occhiello">{X["perc"]}</p><h3>{e(pc["nome"])}</h3>
-      <p class="prezzo-p">€ {e(pc["prezzo"])} <small>{X["pp"]}</small></p>{righe}</section></div></div>'''
+      <p class="prezzo-p">€ {e(pc["prezzo"])} <small>{X["pp"]}</small></p>{avv_p}{righe}</section></div></div>'''
 
 # ── carta: una sezione per blocco, poi pagine bilanciate
 blocchi = []

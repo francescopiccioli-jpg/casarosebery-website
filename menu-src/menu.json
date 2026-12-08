@@ -68,7 +68,13 @@
           ],
           "titolo_en": "Dessert"
         }
-      ]
+      ],
+      "nascondi_il": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "avviso": "Non valido il 25 e 26 dicembre",
+      "avviso_en": "Not available on 25 and 26 December"
     },
     {
       "nome": "Memorie del Gusto",
