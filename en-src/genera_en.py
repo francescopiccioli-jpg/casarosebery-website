@@ -142,6 +142,7 @@ T = [
      'The flambéed Tagliata and the Crêpe Suzette with Grand Marnier are finished in the dining room, before your eyes.'),
     ('<p class="sottotitolo">Percorsi degustazione · minimo 2 persone</p>', '<p class="sottotitolo">Tasting menus · minimum 2 people</p>'),
     ('<span>Antipasti, primo, secondo e dessert</span>', '<span>Starters, pasta, main course and dessert</span>'),
+    ('<span>Non valido il 25 e 26 dicembre</span>', '<span>Not available on 25 and 26 December</span>'),
     ('<span>Brasato, Genovese, Tagliata flambè</span>', '<span>Braised beef, Genovese, flambéed Tagliata</span>'),
     ('class="btn-gold">Sfoglia il menu</a>', 'class="btn-gold">Browse the menu</a>'),
     ('class="btn-ghost">Prenota un tavolo</a>', 'class="btn-ghost">Book a table</a>'),

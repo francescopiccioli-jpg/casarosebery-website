@@ -119,9 +119,10 @@ def contenuto(L):
             + (f' <small>({e(tr(pt, "nota", lg))})</small>' if pt.get("nota") else "")
             + "</h5><ul>" + "".join(piatto(p, L) for p in pt["piatti"]) + "</ul></div>"
             for pt in pc["portate"])
+        avv = f'<p class="avviso">{e(tr(pc, "avviso", lg))}</p>' if pc.get("avviso") else ""
         nasc = f' data-nascondi-il="{",".join(pc["nascondi_il"])}"' if pc.get("nascondi_il") else ""
         schede.append(f'<article class="percorso"{nasc}><header><h3>{e(pc["nome"])}</h3>'
-                      f'<p class="pp">€ {e(pc["prezzo"])} <span>{L["pp"]}</span></p></header>'
+                      f'<p class="pp">€ {e(pc["prezzo"])} <span>{L["pp"]}</span></p>{avv}</header>'
                       f'{portate}<p class="escl">{L["escl"]}</p></article>')
     corpo.append(f'<section id="degustazione" class="sez"><h2>{L["degu_tit"]}</h2>'
                  f'<div class="percorsi">{"".join(schede)}</div></section>')
@@ -213,6 +214,7 @@ main {{ max-width:860px; margin:0 auto; padding:16px 20px 60px; }}
 .percorso .riga h4 {{ font-size:19px; }}
 .percorso .desc {{ color:rgba(255,255,255,0.72); font-size:13px; }}
 .percorso .punti {{ display:none; }}
+.avviso {{ margin-top:8px; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--oro-lt, #d9b66a); }}
 .escl {{ text-align:center; font-size:11px; color:rgba(255,255,255,0.65); margin-top:18px; font-style:italic; }}
 .info {{ margin-top:56px; background:#fff; border:1px solid var(--sabbia); padding:24px; font-size:13px; color:#5d5446; }}
 .gf {{ font-family:'Jost',sans-serif; font-size:10px; letter-spacing:1px; text-transform:uppercase; color:#4f7a52; border:1px solid #4f7a52; padding:0 4px; margin-left:6px; vertical-align:middle; white-space:nowrap; }}
