@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Pub — Casa Rosebery</title>
+<meta name="description" content="Il menu del Pub di Casa Rosebery, Posillipo.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root { --nero:#0e0d0a; --oro:#b8923a; --oro-lt:#d4aa5a; --crema:#faf8f3; --sabbia:#e8e0d0; --text:#1a1208; --muted:#5d5446; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:'Inter',sans-serif; font-weight:300; background:var(--crema); color:var(--text); line-height:1.6; }
+a { color:inherit; }
+.top { background:var(--nero); color:#fff; text-align:center; padding:26px 20px 30px; }
+.top img { height:64px; width:auto; }
+.top .eyebrow { display:block; color:var(--oro-lt); font-size:10px; letter-spacing:4px; text-transform:uppercase; margin-top:14px; }
+.top h1 { font-family:'Cormorant Garamond',serif; font-weight:400; font-size:34px; margin-top:6px; }
+nav { position:sticky; top:0; z-index:5; background:var(--nero); border-top:1px solid rgba(184,146,58,.35); overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+nav::-webkit-scrollbar { display:none; }
+nav a { display:inline-block; padding:13px 16px; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,.8); text-decoration:none; }
+nav a:active, nav a:focus-visible { color:var(--oro-lt); }
+main { max-width:720px; margin:0 auto; padding:0 18px 40px; }
+.sez { padding-top:42px; scroll-margin-top:48px; }
+.sez h2 { font-family:'Cormorant Garamond',serif; font-weight:400; font-size:32px; text-align:center; }
+.sez h2::after { content:''; display:block; width:40px; height:1px; background:var(--oro); margin:12px auto 0; }
+.lista { list-style:none; margin-top:18px; }
+.piatto { padding:14px 0; border-bottom:1px solid var(--sabbia); }
+.riga { display:flex; align-items:baseline; gap:10px; }
+.riga h4 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:20px; line-height:1.25; }
+.punti { flex:1; border-bottom:1px dotted #c9bfa9; transform:translateY(-4px); }
+.prezzo { font-size:14px; font-weight:500; white-space:nowrap; }
+.desc { font-size:13.5px; color:var(--muted); margin-top:3px; }
+.percorso { background:var(--nero); color:#fff; padding:28px 22px; border:1px solid rgba(184,146,58,.35); }
+.percorso h3 { font-family:'Cormorant Garamond',serif; font-weight:400; font-style:italic; font-size:30px; color:var(--oro-lt); text-align:center; }
+.pp { text-align:center; font-size:20px; margin-top:4px; }
+.intro { text-align:center; color:rgba(255,255,255,.7); font-size:13.5px; margin-top:10px; }
+.gruppo { margin-top:18px; padding-top:16px; border-top:1px solid rgba(255,255,255,.1); }
+.gruppo h5 { font-size:10px; font-weight:500; letter-spacing:2px; text-transform:uppercase; color:var(--oro-lt); }
+.gruppo p { font-size:14px; color:rgba(255,255,255,.85); margin-top:4px; }
+.nota-prezzi { text-align:center; font-size:12px; color:var(--muted); margin-top:30px; }
+footer { text-align:center; font-size:11px; color:var(--muted); padding:10px 20px 40px; max-width:520px; margin:0 auto; }
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="/logo-chiaro.png" alt="Casa Rosebery">
+  <span class="eyebrow">Casa Rosebery</span>
+  <h1>Menu Pub</h1>
+</header>
+<nav aria-label="Sezioni del menu"><a href="#antipasti">Antipasti</a><a href="#secondi">Secondi</a><a href="#panini">Panini</a><a href="#panino">Componi panino</a><a href="#patate">Componi patate stick</a></nav>
+<main>
+<section class="sez" id="antipasti"><h2>Antipasti</h2><ul class="lista"><li class="piatto"><div class="riga"><h4>Ribs</h4></div><p class="desc">Costine di maiale glassate, tenere e saporite.</p></li><li class="piatto"><div class="riga"><h4>Alette di pollo</h4></div><p class="desc">Croccanti fuori e succose dentro, perfette per iniziare.</p></li><li class="piatto"><div class="riga"><h4>Straccetti di pollo</h4></div><p class="desc">Bocconcini dorati e croccanti da intingere nelle salse.</p></li><li class="piatto"><div class="riga"><h4>Mozzarelline impanate</h4></div><p class="desc">Cuore filante in panatura dorata.</p></li><li class="piatto"><div class="riga"><h4>Jalapeños piccanti</h4></div><p class="desc">Peperoncini farciti con nota piccante decisa.</p></li><li class="piatto"><div class="riga"><h4>Fagioli alla messicana</h4></div><p class="desc">Caldi e speziati, ideali come accompagnamento o piatto da condivisione.</p></li></ul></section>
+<section class="sez" id="secondi"><h2>Secondi</h2><ul class="lista"><li class="piatto"><div class="riga"><h4>Entrecôte argentina con patate al forno</h4></div><p class="desc">Taglio deciso servito con patate dorate al forno.</p></li><li class="piatto"><div class="riga"><h4>Hamburger 220 gr con patate stick fritte</h4></div><p class="desc">Carne bovina da 220 g accompagnata da patate stick croccanti.</p></li><li class="piatto"><div class="riga"><h4>Stinco di maiale al forno con friarielli</h4></div><p class="desc">Cottura lenta al forno con il contrasto amaro e saporito dei friarielli.</p></li><li class="piatto"><div class="riga"><h4>Mortadella arrosto</h4></div><p class="desc">Fetta spessa rosolata, aromatica e gustosa.</p></li><li class="piatto"><div class="riga"><h4>Tagliere di salumi e formaggi</h4></div><p class="desc">Selezione di affettati e formaggi da condividere.</p></li><li class="piatto"><div class="riga"><h4>Mais, prosciutto cotto e formaggio</h4></div><p class="desc">Piatto caldo e filante, semplice e appagante.</p></li></ul></section>
+<section class="sez" id="panini"><h2>Panini</h2><ul class="lista"><li class="piatto"><div class="riga"><h4>Hot dog classico</h4></div><p class="desc">Würstel in pane morbido con condimenti della casa.</p></li><li class="piatto"><div class="riga"><h4>Chicken</h4></div><p class="desc">Burger di pollo, insalata, pomodoro, bacon e cheddar.</p></li><li class="piatto"><div class="riga"><h4>Pulled pork</h4></div><p class="desc">Carne di maiale sfilacciata, patate al forno, bacon, cheddar, cipolla caramellata e salsa BBQ.</p></li><li class="piatto"><div class="riga"><h4>Smash burger</h4></div><p class="desc">Burger di scottona, bacon, cheddar, insalata, pomodoro, cetriolo e ketchup.</p></li><li class="piatto"><div class="riga"><h4>American burger</h4></div><p class="desc">Hamburger di scottona, bacon, uovo all&#x27;occhio di bue e fonduta cacio e pepe.</p></li><li class="piatto"><div class="riga"><h4>Vegano</h4></div><p class="desc">Burger di verdure, insalata e pomodoro.</p></li></ul></section>
+<section class="sez" id="panino"><div class="percorso"><h3>Componi il tuo panino</h3><p class="intro">Scegli la base e personalizza il tuo panino combinando ingredienti a piacere.</p><div class="gruppo"><h5>Carne e burger</h5><p>Salsiccia, würstel, burger di scottona, pulled pork, bacon, prosciutto cotto, cotoletta, pollo grigliato, burger vegano</p></div><div class="gruppo"><h5>Formaggi e filati</h5><p>Cheddar, sottiletta, provola, cacio e pepe</p></div><div class="gruppo"><h5>Contorni</h5><p>Pomodoro, insalata, parmigiana, patate fritte, patate al forno, cipolla caramellata, melanzane grigliate, zucchine grigliate, peperoni grigliati, uova</p></div></div></section>
+<section class="sez" id="patate"><div class="percorso"><h3>Componi le tue patate stick</h3><p class="intro">Base di patate stick calde da arricchire con:</p><div class="gruppo"><h5>Carne e burger</h5><p>Salsiccia, würstel, polpette</p></div><div class="gruppo"><h5>Formaggi e filati</h5><p>Cheddar, sottiletta, provola, cacio e pepe</p></div></div></section>
+
+</main>
+<footer>Per qualsiasi allergia o intolleranza chiedi al nostro personale prima di ordinare.</footer>
+<script src="/js/analytics.js" defer></script>
+</body>
+</html>

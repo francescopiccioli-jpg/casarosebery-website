@@ -87,6 +87,7 @@ jobs:
             eventi-src/**
             eventi-privati-src/**
             serata-src/**
+            pub-src/**
             pagine-src/**
             stampa-src/**
             vini-src/**
