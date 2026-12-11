@@ -1,0 +1,42 @@
+{
+  "titolo": "Menu Pub",
+  "nota_prezzi": "",
+  "sezioni": [
+    {"id": "antipasti", "titolo": "Antipasti", "voci": [
+      ["Ribs", "Costine di maiale glassate, tenere e saporite.", ""],
+      ["Alette di pollo", "Croccanti fuori e succose dentro, perfette per iniziare.", ""],
+      ["Straccetti di pollo", "Bocconcini dorati e croccanti da intingere nelle salse.", ""],
+      ["Mozzarelline impanate", "Cuore filante in panatura dorata.", ""],
+      ["Jalapeños piccanti", "Peperoncini farciti con nota piccante decisa.", ""],
+      ["Fagioli alla messicana", "Caldi e speziati, ideali come accompagnamento o piatto da condivisione.", ""]
+    ]},
+    {"id": "secondi", "titolo": "Secondi", "voci": [
+      ["Entrecôte argentina con patate al forno", "Taglio deciso servito con patate dorate al forno.", ""],
+      ["Hamburger 220 gr con patate stick fritte", "Carne bovina da 220 g accompagnata da patate stick croccanti.", ""],
+      ["Stinco di maiale al forno con friarielli", "Cottura lenta al forno con il contrasto amaro e saporito dei friarielli.", ""],
+      ["Mortadella arrosto", "Fetta spessa rosolata, aromatica e gustosa.", ""],
+      ["Tagliere di salumi e formaggi", "Selezione di affettati e formaggi da condividere.", ""],
+      ["Mais, prosciutto cotto e formaggio", "Piatto caldo e filante, semplice e appagante.", ""]
+    ]},
+    {"id": "panini", "titolo": "Panini", "voci": [
+      ["Hot dog classico", "Würstel in pane morbido con condimenti della casa.", ""],
+      ["Chicken", "Burger di pollo, insalata, pomodoro, bacon e cheddar.", ""],
+      ["Pulled pork", "Carne di maiale sfilacciata, patate al forno, bacon, cheddar, cipolla caramellata e salsa BBQ.", ""],
+      ["Smash burger", "Burger di scottona, bacon, cheddar, insalata, pomodoro, cetriolo e ketchup.", ""],
+      ["American burger", "Hamburger di scottona, bacon, uovo all'occhio di bue e fonduta cacio e pepe.", ""],
+      ["Vegano", "Burger di verdure, insalata e pomodoro.", ""]
+    ]}
+  ],
+  "componi": [
+    {"id": "panino", "titolo": "Componi il tuo panino", "intro": "Scegli la base e personalizza il tuo panino combinando ingredienti a piacere.", "prezzo": "", "gruppi": [
+      ["Carne e burger", "Salsiccia, würstel, burger di scottona, pulled pork, bacon, prosciutto cotto, cotoletta, pollo grigliato, burger vegano"],
+      ["Formaggi e filati", "Cheddar, sottiletta, provola, cacio e pepe"],
+      ["Contorni", "Pomodoro, insalata, parmigiana, patate fritte, patate al forno, cipolla caramellata, melanzane grigliate, zucchine grigliate, peperoni grigliati, uova"]
+    ]},
+    {"id": "patate", "titolo": "Componi le tue patate stick", "intro": "Base di patate stick calde da arricchire con:", "prezzo": "", "gruppi": [
+      ["Carne e burger", "Salsiccia, würstel, polpette"],
+      ["Formaggi e filati", "Cheddar, sottiletta, provola, cacio e pepe"]
+    ]}
+  ],
+  "dolci": {"pubblica": false, "titolo": "Dolci", "voci": []}
+}

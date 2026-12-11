@@ -29,8 +29,11 @@ RewriteRule ^(readme\.html|license\.txt|wp-config.*)$ - [F,L]
 # 4e. Indirizzo breve del QR delle serate evento
 RewriteRule ^serata/?$ serata.html [L,NC]
 
+# 4f. Indirizzo breve del QR del menu Pub (pagina non linkata dal sito e non indicizzata)
+RewriteRule ^pub/?$ pub.html [L,NC]
+
 # 4. Bozza non pubblica
-RewriteRule ^(casarosebery_site\.html|menu-src|eventi-src|eventi-privati-src|pagine-src|serata-src|stampa-src|vini-src|en-src)(/|$) - [F,L]
+RewriteRule ^(casarosebery_site\.html|menu-src|eventi-src|eventi-privati-src|pagine-src|serata-src|pub-src|stampa-src|vini-src|en-src)(/|$) - [F,L]
 
 
 # 4c. Vecchi URL del menu (WordPress / QR code stampati) -> nuova pagina menu
@@ -62,6 +65,10 @@ Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 Header always unset X-Powered-By
+# Il menu Pub si raggiunge solo dal QR: niente indicizzazione
+<FilesMatch "^pub\.html$">
+Header set X-Robots-Tag "noindex, nofollow"
+</FilesMatch>
 </IfModule>
 
 # Cache per immagini e file statici
