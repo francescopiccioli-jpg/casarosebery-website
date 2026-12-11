@@ -123,7 +123,7 @@ T = [
     ('class="btn-ghost">Percorso Tagli d\'Oro · € 80</a>', 'class="btn-ghost">"Tagli d\'Oro" tasting menu · € 80</a>'),
 
     # ── cucina ──
-    ('aria-label="La Cucina di Casa Rosebery"', 'aria-label="The Casa Rosebery Kitchen"'),
+    ('aria-label="Lo chef di Casa Rosebery con un piatto in mano"', 'aria-label="The Casa Rosebery chef holding a plate"'),
     ('<span class="num">II · La Cucina</span>', '<span class="num">II · The Kitchen</span>'),
     ('<h2>La tradizione,<br><em>rivisitata</em></h2>', '<h2>Tradition,<br><em>reimagined</em></h2>'),
     ('Accanto alla brace, una cucina che parte dalle ricette napoletane di casa e le racconta con tecnica e leggerezza. Il menu segue le stagioni e alcuni piatti si completano davanti a te.',
