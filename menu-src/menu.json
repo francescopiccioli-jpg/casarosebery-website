@@ -1,5 +1,5 @@
 {
-  "aggiornato": "Ottobre 2026",
+  "aggiornato": "Dicembre 2026",
   "percorsi": [
     {
       "nome": "Dal Vesuvio all'Etna",
@@ -510,7 +510,7 @@
         },
         {
           "nome": "Pezzata Nera",
-          "prezzo": "9",
+          "prezzo": "90",
           "desc": "Razza storica italiana a duplice attitudine, rivalutata dai migliori maestri macellai.",
           "desc_en": "A historic Italian dual-purpose breed, rediscovered by the best master butchers."
         },
@@ -747,6 +747,6 @@
     }
   ],
   "mostra_allergeni": true,
-  "aggiornato_en": "October 2026",
+  "aggiornato_en": "December 2026",
   "mostra_pdf": true
 }
